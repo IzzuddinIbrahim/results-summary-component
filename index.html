@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Mentor | Result Summary Component</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card">
+        <!--result-->
+        <div class="result">
+            <h2 class="result-title">Your Result</h2>
+            <div class="score-circle">
+                <span class="score">76</span>
+                <span class="total-score">of 100</span>
+            </div>
+            <h3 class="rating">Great</h3>
+            <p class="description">You scored higher than 65% of the people who have taken these tests.</p>
+        </div>
+
+        <!--summary-->
+            <div class="summary">
+                <h2 class="summary-title">Summary</h2>
+                <div class="summary-items">
+                    <!--reaction-->
+                    <div class="summary-item reaction">
+                        <div class="item-title">
+                            <img src="icon-reaction.svg" alt="icon-reaction">
+                            Reaction
+                        </div>
+                        <div class="item-score">80 <span class="item-total">/ 100</span></div>
+                    </div>
+
+                    <!--memory-->
+                    <div class="summary-item memory">
+                        <div class="item-title">
+                            <img src="icon-memory.svg" alt="icon-memory">
+                            Memory
+                        </div>
+                        <div class="item-score">92 <span class="item-total">/ 100</span></div>
+                    </div>
+
+                    <!--verbal-->
+                    <div class="summary-item verbal">
+                        <div class="item-title">
+                            <img src="icon-verbal.svg" alt="icon-verbal">
+                            Verbal
+                        </div>
+                        <div class="item-score">61 <span class="item-total">/ 100</span></div>
+                    </div>
+
+                    <!--visual-->
+                    <div class="summary-item visual">
+                        <div class="item-title">
+                            <img src="icon-visual.svg" alt="icon-visual">
+                            Visual
+                        </div>
+                        <div class="item-score">73 <span class="item-total">/ 100</span></div>
+                    </div>
+                </div>
+
+                <!--button-->
+
+                <button class="continue-btn">Continue</button>
+            </div>
+    </div>
+</body>
+</html>
